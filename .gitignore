@@ -1,0 +1,17 @@
+# Node (just in case)
+node_modules/
+
+# Environment files
+.env
+
+# Mac system files
+.DS_Store
+
+# Logs
+*.log
+
+# WordPress uploads (images will be stored but not pushed)
+wp-content/uploads/
+
+# Cache files
+wp-content/cache/
