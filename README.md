@@ -1,0 +1,1 @@
+# trendyfrenzy-store
